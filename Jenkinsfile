@@ -14,7 +14,7 @@ pipeline {
                     def scannerHome = tool 'sonar-scanner'
                     withSonarQubeEnv('sonarqube') {
                         sh """
-                            "${scannerHome}/bin/sonar-scanner" \
+                            "${scannerHome}/bin/sonarqube" \
                               -Dsonar.projectKey=login-app \
                               -Dsonar.projectName="Login Application" \
                               -Dsonar.sources=.
